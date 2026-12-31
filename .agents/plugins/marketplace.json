@@ -1,0 +1,12 @@
+{
+  "name": "xyz-services",
+  "interface": { "displayName": "XYZ Services" },
+  "plugins": [
+    {
+      "name": "xyz-services",
+      "source": { "source": "local", "path": "./plugin" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

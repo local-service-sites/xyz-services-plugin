@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "xyz-services": { "type": "http", "url": "https://admin.xyzservices.com/mcp" }
+  }
+}

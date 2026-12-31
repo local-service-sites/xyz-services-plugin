@@ -1,0 +1,12 @@
+{
+  "name": "xyz-services",
+  "description": "The plugin that connects a person's agent to the XYZ Services workspace",
+  "owner": { "name": "XYZ Services" },
+  "plugins": [
+    {
+      "name": "xyz-services",
+      "source": "./plugin",
+      "description": "Work in the XYZ Services workspace from your own agent"
+    }
+  ]
+}
