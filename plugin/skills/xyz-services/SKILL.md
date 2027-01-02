@@ -11,11 +11,20 @@ XYZ Services is a field service company. The `xyz-services` tools open its works
 
 1. When you need to know who you act for, or which tools the company has, call `workspace_read`.
 2. Before you say how something is done here, look with `knowledge_search`, then open the document with `knowledge_read`. Name the document you used. If there is none, say so. Do not fill the gap with a guess.
-3. Before you add a person or a record, look for one that is already there: `team_list` for people, `plugins_read` for records in a tool. If one looks the same, show it and ask.
+3. Before you add a person or a record, look for one that is already there: `team_list` for people, `search_find` for everything else. If one looks the same, show it and ask.
+
+## The company's own tools
+
+What the company works with is in the tools it added, and those differ from company to company.
+
+1. To find one record by name, phone or email, use `search_find`.
+2. To do something, describe it to `tools_find`, such as "add a contact". It gives the actions that fit and what each one takes.
+3. When you do not know the words, look around with `tools_browse`. It opens the menu the way a person does: start at the top, open Settings, then Brands, and it shows what can be done there. It covers the whole workspace, not only the added tools.
+4. Run a read with `tools_read` and a change with `tools_change`.
 
 ## Changing something
 
-- Read it first. Send what you read as `expected`, or as `revision` for a document. That is how the workspace knows nobody changed it in between.
+- Read it first, then send back what the action asks for from that read. Its input names it: `version` for a record in a tool, a brand or a role, `revision` for a document or a plugin, `expected` for a person, a profile or the company. That is how the workspace knows nobody changed it in between.
 - If it is refused because someone else changed it, read it again, tell the person what is different and ask whether to go on.
 - Send every field a tool asks for. A document is saved whole, so leave nothing out of its text.
 - After a change, say what changed in one or two sentences.

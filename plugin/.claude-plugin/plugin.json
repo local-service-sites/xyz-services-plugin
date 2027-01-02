@@ -1,7 +1,7 @@
 {
   "name": "xyz-services",
   "displayName": "XYZ Services",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Work in the XYZ Services workspace: its procedures, people, tools and activity, as yourself and with only the actions you choose.",
   "author": { "name": "XYZ Services" }
 }
